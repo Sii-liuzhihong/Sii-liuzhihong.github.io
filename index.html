@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>刘志宏 · 具身智能与机器人规划</title>
+  <meta name="description" content="刘志宏的学术主页。研究具身智能、机器人任务规划与强化学习。">
+  <meta name="theme-color" content="#f8f7f2">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="刘志宏 · 具身智能与机器人规划">
+  <meta property="og:description" content="刘志宏的学术主页。研究具身智能、机器人任务规划与强化学习。">
+  <link rel="alternate" hreflang="en" href="en.html">
+  <link rel="alternate" hreflang="zh-CN" href="index.html">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="#top" aria-label="刘志宏，返回页首"><span class="monogram" aria-hidden="true">ZL</span><span>Zhihong Liu</span></a>
+      <nav aria-label="主导航">
+        <a href="#research">科研工作</a>
+        <a href="#background">教育与荣誉</a>
+        <a class="language" lang="en" hreflang="en" href="en.html">English</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <section class="hero" aria-labelledby="name">
+      <div class="intro">
+        <div class="discipline"><span aria-hidden="true"></span>Embodied Intelligence</div>
+        <h1 id="name" lang="en">Zhihong Liu<span class="name-zh" lang="zh-CN">刘志宏</span></h1>
+        <p class="role">上海创智学院与西安交通大学联合培养博士生</p>
+        <p class="bio">我研究机器人如何理解人的意图。当用户只说“准备晚餐”时，机器人怎样推断需要完成哪些子任务，又怎样验证每一步都可以执行？我用强化学习和符号规划研究这些问题。</p>
+        <div class="contact-links">
+          <a class="button" href="mailto:liuzhihong1026@163.com">邮件联系 <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="https://scholar.google.com/citations?user=lZGDweMAAAAJ">Google Scholar <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="https://github.com/Sii-liuzhihong">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="portrait-area">
+        <div class="portrait-mount">
+          <figure class="portrait">
+            <img src="assets/zhihong-liu.webp" alt="刘志宏的肖像" width="319" height="446">
+            <figcaption><span>中国 · 上海</span><span class="affiliation" lang="en">SII / XJTU</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+    <section id="research" class="research" aria-labelledby="research-title">
+      <div class="section-heading"><h2 id="research-title">科研工作</h2><span aria-hidden="true"></span></div>
+      <article class="feature">
+        <div class="feature-copy">
+          <p class="venue"><i aria-hidden="true"></i> NeurIPS 2026 <span> / </span> 共同第一作者</p>
+          <h3 class="feature-title">TGPO</h3>
+          <p class="paper-title" lang="en">Trace-Guided Policy Optimization for Robot Task Planning via Verifiable Subgoal Generation</p>
+          <p class="abstract">面对“准备晚餐”这样的指令，TGPO 让语言模型提出可验证的子目标，再由符号规划器搜索动作序列。训练时，模型利用规划反馈修正偏离用户意图的推理步骤。我们还公开了包含 6.71 万条任务的 AHAT 数据集。</p>
+          <div class="paper-links"><a class="light-link" href="https://tgpo2026.github.io/TGPO/">项目主页 <span aria-hidden="true">↗</span></a> <a class="light-link" href="https://arxiv.org/abs/2602.12244">论文 <span aria-hidden="true">↗</span></a> <a class="light-link" href="https://github.com/Sii-liuzhihong/TGPO">代码 <span aria-hidden="true">↗</span></a> <a class="light-link" href="https://huggingface.co/datasets/SII-liyang2024/AHAT-dataset">数据集 <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <figure class="demo">
+          <video width="854" height="480" playsinline controls preload="none" poster="assets/tgpo-habitat.webp" aria-label="TGPO 在 Habitat 中执行家庭任务的无声演示">
+            <source src="assets/tgpo-habitat.mp4" type="video/mp4">
+            <a href="assets/tgpo-habitat.mp4">观看视频</a>
+          </video>
+          <figcaption><span class="film" aria-hidden="true">▷</span> 为晚宴做准备 · Habitat 仿真演示</figcaption>
+        </figure>
+      </article>
+      <div class="work-list">
+        <article class="work-row">
+          <div class="work-meta"><span class="status-dot"></span> 在研项目</div>
+          <div class="work-copy">
+            <h3 lang="en">Coding Agent for Robot</h3>
+            <p>让机器人用代码调用任务与运动规划（TAMP）工具。在真机上，智能体根据执行反馈定位失败步骤、修改代码，并将验证成功的片段用于同类任务。</p>
+          </div>
+        </article>
+        <article class="work-row">
+          <div class="work-meta">arXiv · 2024</div>
+          <div class="work-copy">
+            <h3 lang="en"><a href="https://arxiv.org/abs/2411.11327">Enhancing Decision Transformer with Diffusion-Based Trajectory Branch Generation <span class="inline-arrow" aria-hidden="true">↗</span></a></h3>
+            <p>我用扩散模型为离线数据中的次优轨迹生成新的后续路径，让 Decision Transformer 能从同一状态学习多种决策，并在 Maze2D 和 AntMaze 中进行了验证。</p>
+            <p class="byline" lang="en"><strong>Zhihong Liu</strong>, Long Qian, Zeyang Liu, Lipeng Wan, Xingyu Chen, Xuguang Lan</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="background" class="background" aria-label="教育与荣誉">
+      <div>
+        <div class="section-heading"><h2>教育背景</h2><span aria-hidden="true"></span></div>
+        <ol class="education"><li><span class="time">2025 — 至今</span><div><h3>博士 · 联合培养</h3><p>上海创智学院与西安交通大学</p></div></li><li><span class="time">2023 — 2025</span><div><h3>硕士 · 人工智能</h3><p>西安交通大学</p></div></li><li><span class="time">2019 — 2023</span><div><h3>本科 · 自动化</h3><p>西安交通大学</p></div></li></ol>
+      </div>
+      <div>
+        <div class="section-heading"><h2>个人荣誉</h2><span aria-hidden="true"></span></div>
+        <ul class="honors">
+          <li><span class="award">国家二等奖</span><p>第十二届全国大学生数学竞赛</p></li>
+          <li><span class="award">银奖</span><p>陕西省大学生程序设计竞赛</p></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><span>© 2026 Zhihong Liu</span><a href="mailto:liuzhihong1026@163.com">liuzhihong1026@163.com</a><a class="back" href="#top">回到顶部 ↑</a></div></footer>
+</body>
+</html>

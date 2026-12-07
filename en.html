@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Zhihong Liu · Embodied Intelligence and Robot Planning</title>
+  <meta name="description" content="Academic homepage of Zhihong Liu. Research in embodied intelligence, robot task planning, and reinforcement learning.">
+  <meta name="theme-color" content="#f8f7f2">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Zhihong Liu · Embodied Intelligence and Robot Planning">
+  <meta property="og:description" content="Academic homepage of Zhihong Liu. Research in embodied intelligence, robot task planning, and reinforcement learning.">
+  <link rel="alternate" hreflang="en" href="en.html">
+  <link rel="alternate" hreflang="zh-CN" href="index.html">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="#top" aria-label="Zhihong Liu, back to top"><span class="monogram" aria-hidden="true">ZL</span><span>Zhihong Liu</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#research">Research</a>
+        <a href="#background">Background</a>
+        <a class="language" lang="zh-CN" hreflang="zh-CN" href="index.html">中文</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <section class="hero" aria-labelledby="name">
+      <div class="intro">
+        <div class="discipline"><span aria-hidden="true"></span>Embodied Intelligence</div>
+        <h1 id="name" lang="en">Zhihong Liu<span class="name-zh" lang="zh-CN">刘志宏</span></h1>
+        <p class="role">PhD student jointly trained at Shanghai Innovation Institute and Xi’an Jiaotong University</p>
+        <p class="bio">I study how robots interpret human intent. When someone asks a robot to prepare dinner, how can it infer the subtasks and check that each step is feasible? I explore these questions through reinforcement learning and symbolic planning.</p>
+        <div class="contact-links">
+          <a class="button" href="mailto:liuzhihong1026@163.com">Email me <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="https://scholar.google.com/citations?user=lZGDweMAAAAJ">Google Scholar <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="https://github.com/Sii-liuzhihong">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="portrait-area">
+        <div class="portrait-mount">
+          <figure class="portrait">
+            <img src="assets/zhihong-liu.webp" alt="Portrait of Zhihong Liu" width="319" height="446">
+            <figcaption><span>Shanghai, China</span><span class="affiliation" lang="en">SII / XJTU</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+    <section id="research" class="research" aria-labelledby="research-title">
+      <div class="section-heading"><h2 id="research-title">Research</h2><span aria-hidden="true"></span></div>
+      <article class="feature">
+        <div class="feature-copy">
+          <p class="venue"><i aria-hidden="true"></i> NeurIPS 2026 <span> / </span> Co-first author</p>
+          <h3 class="feature-title">TGPO</h3>
+          <p class="paper-title" lang="en">Trace-Guided Policy Optimization for Robot Task Planning via Verifiable Subgoal Generation</p>
+          <p class="abstract">TGPO trains a language model to turn open-ended requests into verifiable subgoals. A symbolic planner searches for an action sequence, and planning feedback helps correct reasoning steps that drift from the user’s intent. We released AHAT, a dataset of 67,100 tasks.</p>
+          <div class="paper-links"><a class="light-link" href="https://tgpo2026.github.io/TGPO/">Project <span aria-hidden="true">↗</span></a> <a class="light-link" href="https://arxiv.org/abs/2602.12244">Paper <span aria-hidden="true">↗</span></a> <a class="light-link" href="https://github.com/Sii-liuzhihong/TGPO">Code <span aria-hidden="true">↗</span></a> <a class="light-link" href="https://huggingface.co/datasets/SII-liyang2024/AHAT-dataset">Dataset <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <figure class="demo">
+          <video width="854" height="480" playsinline controls preload="none" poster="assets/tgpo-habitat.webp" aria-label="Silent demonstration of TGPO executing a household task in Habitat">
+            <source src="assets/tgpo-habitat.mp4" type="video/mp4">
+            <a href="assets/tgpo-habitat.mp4">Watch the video</a>
+          </video>
+          <figcaption><span class="film" aria-hidden="true">▷</span> Preparing for a dinner party · Habitat simulation</figcaption>
+        </figure>
+      </article>
+      <div class="work-list">
+        <article class="work-row">
+          <div class="work-meta"><span class="status-dot"></span> Ongoing project</div>
+          <div class="work-copy">
+            <h3 lang="en">Coding Agent for Robot</h3>
+            <p>The agent writes code that calls task and motion planning (TAMP) tools. On a physical robot, it uses execution feedback to locate failed steps, revise its code, and reuse verified routines on similar tasks.</p>
+          </div>
+        </article>
+        <article class="work-row">
+          <div class="work-meta">arXiv · 2024</div>
+          <div class="work-copy">
+            <h3 lang="en"><a href="https://arxiv.org/abs/2411.11327">Enhancing Decision Transformer with Diffusion-Based Trajectory Branch Generation <span class="inline-arrow" aria-hidden="true">↗</span></a></h3>
+            <p>I used a diffusion model to generate branches for suboptimal offline trajectories. These branches let a Decision Transformer learn multiple ways forward from the same state. We evaluated the method on Maze2D and AntMaze.</p>
+            <p class="byline" lang="en"><strong>Zhihong Liu</strong>, Long Qian, Zeyang Liu, Lipeng Wan, Xingyu Chen, Xuguang Lan</p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="background" class="background" aria-label="Background">
+      <div>
+        <div class="section-heading"><h2>Education</h2><span aria-hidden="true"></span></div>
+        <ol class="education"><li><span class="time">2025 — Present</span><div><h3>PhD · Joint training</h3><p>Shanghai Innovation Institute and Xi’an Jiaotong University</p></div></li><li><span class="time">2023 — 2025</span><div><h3>Master’s · Artificial Intelligence</h3><p>Xi’an Jiaotong University</p></div></li><li><span class="time">2019 — 2023</span><div><h3>Bachelor’s · Automation</h3><p>Xi’an Jiaotong University</p></div></li></ol>
+      </div>
+      <div>
+        <div class="section-heading"><h2>Honors</h2><span aria-hidden="true"></span></div>
+        <ul class="honors">
+          <li><span class="award">National Second Prize</span><p>12th Chinese Mathematics Competitions for College Students</p></li>
+          <li><span class="award">Silver Medal</span><p>Shaanxi Provincial Collegiate Programming Contest</p></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><span>© 2026 Zhihong Liu</span><a href="mailto:liuzhihong1026@163.com">liuzhihong1026@163.com</a><a class="back" href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>
